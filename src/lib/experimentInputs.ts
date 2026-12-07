@@ -26,6 +26,8 @@ export interface ListField {
   min?: number;
   max?: number;
   hint?: string;
+  // Only asked when this is true, the same as number fields.
+  when?: (v: Values) => boolean;
 }
 
 export type Field = NumberField | ListField;
