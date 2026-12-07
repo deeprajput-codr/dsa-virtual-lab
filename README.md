@@ -1,4 +1,4 @@
-# DSA Virtual Lab
+# DSA Virtual Lab(deep)
 
 Phase 1 of the DSA Virtual Lab: frontend foundation, design system, authentication, navigation, dashboard, and experiment catalog.
 
