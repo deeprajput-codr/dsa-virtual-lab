@@ -1,0 +1,20 @@
+// Simulator keys the frontend knows how to render. Must match the keys in pages/Workspace.tsx.
+export const SIMULATOR_KEYS = [
+  "array-operations",
+  "stack",
+  "queue",
+  "circular-queue",
+  "singly-linked-list",
+  "doubly-linked-list",
+  "binary-search-tree",
+  "tree-traversal",
+  "bubble-sort",
+  "selection-sort",
+  "insertion-sort",
+  "merge-sort",
+  "quick-sort",
+  "linear-search",
+  "binary-search",
+  "bfs-and-dfs",
+  "hashing",
+] as const;
